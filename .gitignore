@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+src/
+public/
+*.config.js
+*.config.ts
+tsconfig.json
+package.json
+package-lock.json
+README.md
+index.html.bak
